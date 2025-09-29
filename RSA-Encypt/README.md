@@ -15,7 +15,9 @@
 ## Endpoints
 
 - POST `/get-encrypt-data`
+- Invoke-WebRequest -Uri "http://localhost:3000/get-encrypt-data" -Method POST -Headers @{ "Content-Type" = "application/json" } -Body '{"payload":"hello world"}'
 - POST `/get-decrypt-data`
+- Invoke-WebRequest -Uri "http://localhost:3000/get-decrypt-data" -Method POST -Headers @{ "Content-Type" = "application/json" } -Body '{"data1":"<data1>","data2":"<data2>"}'
 
 ## Testing
 
