@@ -8,7 +8,7 @@
    ```
 2. Run the service:
    ```bash
-   npm run start:dev
+   npm run start
    ```
 3. API docs available at [http://localhost:3000/api-docs](http://localhost:3000/api-docs)
 
